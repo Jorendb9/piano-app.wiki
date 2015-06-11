@@ -9,3 +9,4 @@ Wednesday 10-06-2015
 
 - Implemented Mod wheel slider(deviates from design doc) and FX button in UI to allow for navigation to the FX activity (not functional yet)
 - The sample set loaded is no longer hardcoded but takes an 'instrument' String as an argument and selects an appropriate sample set to load based on the given argument.
+- Altered the load order in onCreate to generate the UI *after* loading the sounds, this should fix issues with some buttons not playing sounds on startup.
