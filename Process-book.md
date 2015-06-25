@@ -59,4 +59,15 @@ Monday 22-06-2015
 
 Tuesday 23-06-2015
 
-- Added final UI elements.
+- Added finalized UI elements.
+
+Wednesday 24-06-2015
+
+- Added passing of variables between activities so aftertouch and mod wheel settings are now no longer reset every time FX activity is accessed.
+- Refactored into more functions.
+
+Thursday 25-06-2015
+
+- Fixed buggy Sustain values.
+- Added more UI elements.
+- Finalized and cleaned up code, removed Log statements, added comments where necessary.
