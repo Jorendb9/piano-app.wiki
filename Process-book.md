@@ -69,5 +69,6 @@ Wednesday 24-06-2015
 Thursday 25-06-2015
 
 - Fixed buggy Sustain values.
+- Changed LFO class to properly handle multiple simultaneous notes.
 - Added more UI elements.
 - Finalized and cleaned up code, removed Log statements, added comments where necessary.
